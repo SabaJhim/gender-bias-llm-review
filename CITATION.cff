@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this review or its reading list, please cite it as below."
+title: "Understanding Gendered Stereotype in Large Language Models: A Mini Review on Biasing and Debiasing Techniques"
+type: article
+status: preprint
+date-released: 2026-11-28
+authors:
+  - family-names: Mubashwera
+    given-names: Fairuz
+    affiliation: "Bangladesh University of Engineering and Technology"
+  - family-names: Alam
+    given-names: S. M. Seefat
+    affiliation: "Bangladesh University of Engineering and Technology"
+  - family-names: Das
+    given-names: Shuvra
+    affiliation: "ELITE Research Lab"
+  - family-names: Morol
+    given-names: Md Kishor
+    affiliation: "ELITE Research Lab"
+  - family-names: Hossen
+    given-names: Md Jakir
+    affiliation: "ELITE Research Lab; Multimedia University"
+  - family-names: Nandi
+    given-names: Dip
+    affiliation: "ELITE Research Lab; American International University-Bangladesh"
+  - family-names: Rahman
+    given-names: Mashiour
+    affiliation: "ELITE Research Lab; American International University-Bangladesh"
+  - family-names: Jubair
+    given-names: Abdullah Al
+    affiliation: "ELITE Research Lab; American International University-Bangladesh"
+keywords:
+  - large language models
+  - gender bias
+  - stereotypes
+  - fairness
+  - debiasing
+license: CC-BY-4.0
