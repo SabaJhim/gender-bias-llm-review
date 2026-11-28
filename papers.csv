@@ -1,0 +1,60 @@
+ref,authors,year,title,venue,section_in_review,link
+1,Bajaj et al.,2024,Evaluating gender bias of LLMs in making morality judgements,Findings of EMNLP 2024,Introduction,https://aclanthology.org/2024.findings-emnlp.928/
+2,(authors in ICWSM proceedings),2025,Human and LLM biases in hate speech annotations: A socio-demographic analysis of annotators and targets,ICWSM 2025,Sources: training data (annotation bias),https://ojs.aaai.org/index.php/ICWSM/article/view/35837
+3,Guo et al.,2024,"Bias in large language models: Origin, evaluation, and mitigation",arXiv,Sources: training data (spatial & temporal bias),https://arxiv.org/abs/2411.10915
+4,Bolukbasi et al.,2016,Man is to computer programmer as woman is to homemaker? Debiasing word embeddings,NeurIPS 2016,Introduction; Debiasing: balanced corpus construction,https://arxiv.org/abs/1607.06520
+5,Yang et al.,2025,Bias A-head? Analyzing bias in transformer-based language model attention heads,TrustNLP 2025,Sources: model architecture,https://aclanthology.org/2025.trustnlp-main.18/
+6,Ali et al.,2024,"Understanding the interplay of scale, data, and bias in language models: A case study with BERT",arXiv,Sources: model scaling,https://arxiv.org/abs/2407.21058
+7,Bartl & Leavy,2024,From 'showgirls' to 'performers': Fine-tuning with gender-inclusive language for bias reduction in LLMs,GeBNLP 2024,Sources: fine-tuning & alignment,https://aclanthology.org/2024.gebnlp-1.18/
+8,Zhang et al.,2025,GenderAlign: An alignment dataset for mitigating gender bias in large language models,ACL 2025,Sources: fine-tuning & alignment,https://aclanthology.org/2025.acl-long.553/
+9,Gao & Kreiss,2025,Measuring bias or measuring the task: Understanding the brittle nature of LLM gender biases,EMNLP 2025,Sources: prompt design & inference,https://aclanthology.org/2025.emnlp-main.342/
+10,Caliskan et al.,2017,Semantics derived automatically from language corpora contain human-like biases,Science,Metrics: embedding-based (WEAT),https://doi.org/10.1126/science.aal4230
+11,Hosain & Morol,2025,Intrinsic linguistic bias in formal vs. informal Bengali pragmatics with progressive context inflation,IJCNLP-AACL 2025,Introduction (evaluation),
+12,Nadeem et al.,2021,StereoSet: Measuring stereotypical bias in pretrained language models,ACL-IJCNLP 2021,Metrics: probability-based (StereoSet ICAT),https://aclanthology.org/2021.acl-long.416/
+13,Naik et al.,2023,Reducing gender bias in machine translation through counterfactual data generation,arXiv,Debiasing: counterfactual data augmentation; Tasks: machine translation,https://arxiv.org/abs/2311.16362
+14,Han et al.,2025,Debiasing LLMs by masking unfairness-driving attention heads,arXiv,Debiasing: attention-head masking,https://arxiv.org/abs/2510.10142
+15,Li et al.,2024,Prompting fairness: Integrating causality to debias large language models,arXiv,Debiasing: inference-time prompting (DDP),https://arxiv.org/abs/2403.08743
+16,Li et al.,2025,Understanding and mitigating the bias inheritance in LLM-based data augmentation on downstream tasks,arXiv,Debiasing: preference tuning with fairness constraints,https://arxiv.org/abs/2502.04419
+17,Gonen & Goldberg,2019,Lipstick on a pig: Debiasing methods cover up systematic gender biases in word embeddings but do not remove them,NAACL 2019,Introduction (debiasing trade-offs),https://aclanthology.org/N19-1061/
+18,De-Arteaga et al.,2019,Bias in bios: A case study of semantic representation bias in a high-stakes setting,FAT* 2019,Introduction (debiasing trade-offs),https://doi.org/10.1145/3287560.3287572
+19,Prost et al.,2019,Debiasing embeddings for reduced gender bias in text classification,GeBNLP 2019,Introduction (debiasing trade-offs),https://aclanthology.org/W19-3810/
+20,Saunders & Byrne,2020,Reducing gender bias in neural machine translation as a domain adaptation problem,ACL 2020,Introduction; Tasks: machine translation,
+21,Zhao et al.,2018,Gender bias in coreference resolution: Evaluation and debiasing methods,NAACL 2018,Taxonomy: disparate performance; Tasks: coreference resolution,https://aclanthology.org/N18-2003/
+22,Khan et al.,2025,Investigating intersectional bias in large language models using confidence disparities in coreference resolution,arXiv,Tasks: coreference resolution,https://arxiv.org/abs/2508.07111
+23,Parrish et al.,2022,BBQ: A hand-built bias benchmark for question answering,Findings of ACL 2022,Introduction (benchmarks); Tasks: question answering,https://aclanthology.org/2022.findings-acl.165/
+24,Ding et al.,2025,Gender bias in large language models across multiple languages: A case study of ChatGPT,TrustNLP 2025,Introduction; Tasks: multilingual,https://aclanthology.org/2025.trustnlp-main.36/
+25,Hosain & Morol,2025,B-REASO: A multi-level multi-faceted Bengali evaluation suite for foundation models,Findings of EMNLP 2025,Introduction; Tasks: multilingual,https://aclanthology.org/2025.findings-emnlp.492/
+26,Menz et al.,2024,Gender representation of health care professionals in large language model-generated stories,JAMA Network Open,Taxonomy: stereotyping bias,https://doi.org/10.1001/jamanetworkopen.2024.34997
+27,Chen et al.,2025,"More women, same stereotypes: Unpacking the gender bias paradox in large language models",CIKM 2025,Taxonomy: representation bias,https://doi.org/10.1145/3746252.3760969
+28,Dawkins et al.,2025,Gender-neutral machine translation strategies in practice,GITT 2025,Taxonomy: disparate performance (MT),https://aclanthology.org/2025.gitt-1.5/
+29,Derner et al.,2025,Leveraging large language models to measure gender representation bias in gendered language corpora,GeBNLP 2025,Sources: training data,https://aclanthology.org/2025.gebnlp-1.39/
+30,Proebsting & Poliak,2025,Biases in large language model-elicited text: A case study in natural language inference,COLING 2025,Sources: training data (LLM-generated labels),https://aclanthology.org/2025.coling-main.389/
+31,Ovalle et al.,2024,Tokenization matters: Navigating data-scarce tokenization for gender inclusive language technologies,Findings of NAACL 2024,Sources: tokenization,https://aclanthology.org/2024.findings-naacl.113/
+32,Cai et al.,2024,Locating and mitigating gender bias in large language models,Advanced Intelligent Computing Technology and Applications (Springer),Sources: model architecture,
+33,Soldaini et al.,2024,Dolma: An open corpus of three trillion tokens for language model pretraining research,ACL 2024,Sources: pretraining,https://aclanthology.org/2024.acl-long.840/
+34,Thaler et al.,2024,How far can bias go? Tracing bias from pretraining data to alignment,arXiv,Sources: pretraining; Debiasing: reward model redesign,https://arxiv.org/abs/2411.19240
+35,Gallegos et al.,2024,Bias and fairness in large language models: A survey,Computational Linguistics,Sources: model scaling,https://doi.org/10.1162/coli_a_00524
+36,Ovalle et al.,2025,The root shapes the fruit: On the persistence of gender-exclusive harms in aligned language models,FAccT 2025,Sources: fine-tuning & alignment,https://doi.org/10.1145/3715275.3732196
+37,Khreich & Doughman,2025,Genderly: A data-centric gender bias detection system,Complex & Intelligent Systems,Sources: fine-tuning & alignment,https://doi.org/10.1007/s40747-025-01859-z
+38,Christian et al.,2026,Reward models inherit value biases from pretraining,arXiv,Sources: fine-tuning & alignment; Debiasing: reward model redesign,https://arxiv.org/abs/2601.20838
+39,Neumann et al.,2025,Position is power: System prompts as a mechanism of bias in large language models (LLMs),FAccT 2025,Sources: prompt design & inference,https://doi.org/10.1145/3715275.3732038
+40,Zeng et al.,2024,Prompting for fairness: Mitigating gender bias in large language models with self-debiasing prompting,UMich CSE 595 (OpenReview),Sources: prompt design & inference,https://openreview.net/forum?id=fc9TcAZmKc
+41,Das & Balke,2022,Quantifying bias from decoding techniques in natural language generation,COLING 2022,Sources: prompt design & inference (decoding),
+42,Kraft et al.,2025,Social bias in popular question-answering benchmarks,IJCNLP-AACL 2025,Sources: evaluation & deployment; Tasks: question answering,https://aclanthology.org/2025.ijcnlp-long.79/
+43,Sun et al.,2022,BERTScore is unfair: On social bias in language model-based metrics for text generation,EMNLP 2022,Sources: evaluation & deployment,https://aclanthology.org/2022.emnlp-main.245/
+44,Khenissi,2022,Modeling and debiasing feedback loops in collaborative filtering recommender systems,"PhD thesis, University of Windsor",Sources: evaluation & deployment (feedback loops),
+45,May et al.,2019,On measuring social biases in sentence encoders,NAACL 2019,Metrics: embedding-based (SEAT),https://aclanthology.org/N19-1063/
+46,Guo & Caliskan,2021,Detecting emergent intersectional biases: Contextualized word embeddings contain a distribution of human-like biases,AIES 2021,Metrics: embedding-based (CEAT),https://doi.org/10.1145/3461702.3462536
+47,Nangia et al.,2020,CrowS-Pairs: A challenge dataset for measuring social biases in masked language models,EMNLP 2020,Metrics: probability-based (CrowS-Pairs),https://aclanthology.org/2020.emnlp-main.154/
+48,Webster et al.,2021,Measuring and reducing gendered correlations in pre-trained models,arXiv,Metrics: probability-based (DisCo),https://arxiv.org/abs/2010.06032
+49,Puttick et al.,2024,The bias detection framework: Bias detection in word embeddings and language models for European languages,arXiv,Metrics: probability-based (LPBS),https://arxiv.org/abs/2407.18689
+50,Sheng et al.,2019,The woman worked as a babysitter: On biases in language generation,EMNLP-IJCNLP 2019,Metrics: generated-text-based (Regard),https://aclanthology.org/D19-1339/
+51,Nozza et al.,2021,HONEST: Measuring hurtful sentence completion in language models,NAACL 2021,Metrics: generated-text-based (HONEST),https://aclanthology.org/2021.naacl-main.191/
+52,Dhamala et al.,2021,BOLD: Dataset and metrics for measuring biases in open-ended language generation,FAccT 2021,Metrics: generated-text-based (BOLD),https://arxiv.org/abs/2101.11718
+53,Qian et al.,2019,Reducing gender bias in word-level language models with a gender-equalizing loss function,ACL 2019 Student Research Workshop,Metrics: generated-text-based (co-occurrence ratios),https://aclanthology.org/P19-2031/
+54,Savoldi et al.,2021,Gender bias in machine translation,TACL,Debiasing: balanced corpus construction; Tasks: machine translation,https://aclanthology.org/2021.tacl-1.51/
+55,Bas,2024,Assessing gender bias in LLMs: Comparing LLM outputs with human perceptions and official statistics,arXiv,Debiasing: evaluation-grounded data curation,https://arxiv.org/abs/2411.13738
+56,Vig et al.,2020,Investigating gender bias in language models using causal mediation analysis,NeurIPS 2020,Debiasing: causal debiasing,https://arxiv.org/abs/2004.12265
+57,Mousavian et al.,2025,Towards fair rankings: Leveraging LLMs for gender bias detection and measurement,ICTIR 2025,Debiasing: preference tuning with fairness constraints,
+58,Lucy & Bamman,2021,Gender and representation bias in GPT-3 generated stories,Workshop on Narrative Understanding 2021,Tasks: text generation,https://aclanthology.org/2021.nuse-1.5/
+59,Smirnov et al.,2026,Automatic classifiers underdetect emotions expressed by men,arXiv,Tasks: classification & sentiment,https://arxiv.org/abs/2601.04730
